@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cyjm7kebkjtl7"]
+
+[ext_resource type="Script" uid="uid://bd1p782n54w5o" path="res://Scripts/Rooms/kitchen.gd" id="1_aqpn5"]
+
+[node name="Kitchen" type="Node2D"]
+script = ExtResource("1_aqpn5")

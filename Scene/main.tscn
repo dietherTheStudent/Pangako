@@ -1,0 +1,106 @@
+[gd_scene load_steps=10 format=3 uid="uid://dk7pwo6b5557b"]
+
+[ext_resource type="Script" uid="uid://kykitp4q24ye" path="res://Scripts/main.gd" id="1_75buv"]
+[ext_resource type="Texture2D" uid="uid://dk3q0sj8blbke" path="res://PangakoAssets/Icons/Slot.png" id="1_sblpm"]
+[ext_resource type="Script" uid="uid://b36awul026fed" path="res://Scripts/canvas_ui.gd" id="2_c2iwn"]
+[ext_resource type="Texture2D" uid="uid://evt6y8q5f6pb" path="res://PangakoAssets/Icons/Food icon.png" id="2_r34rm"]
+[ext_resource type="Texture2D" uid="uid://kqnjprrfep8p" path="res://PangakoAssets/Icons/Bath Icon.png" id="3_1xcnr"]
+[ext_resource type="PackedScene" uid="uid://bv8p77lq81jdj" path="res://Scene/Characters/anghelo.tscn" id="3_c2iwn"]
+[ext_resource type="Texture2D" uid="uid://c2mokupvg25te" path="res://PangakoAssets/Icons/bed icon.png" id="4_ow1sv"]
+[ext_resource type="Texture2D" uid="uid://bd2k35js2mnek" path="res://PangakoAssets/Icons/arrow right.png" id="5_75buv"]
+[ext_resource type="Texture2D" uid="uid://5ebfcsq405yv" path="res://PangakoAssets/Icons/Door Icon.png" id="6_c2iwn"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_75buv")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+script = ExtResource("2_c2iwn")
+
+[node name="Anghelo" parent="CanvasLayer" instance=ExtResource("3_c2iwn")]
+position = Vector2(-27, 4)
+
+[node name="KitchenIcon" type="TextureButton" parent="CanvasLayer"]
+offset_left = 375.0
+offset_top = 463.0
+offset_right = 460.72034
+offset_bottom = 548.0
+texture_normal = ExtResource("1_sblpm")
+ignore_texture_size = true
+stretch_mode = 4
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/KitchenIcon"]
+layout_mode = 0
+offset_right = 82.0
+offset_bottom = 82.0
+rounded = true
+fill_mode = 3
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/KitchenIcon"]
+position = Vector2(42, 43)
+scale = Vector2(0.076, 0.076)
+texture = ExtResource("2_r34rm")
+
+[node name="BedIcon" type="TextureButton" parent="CanvasLayer"]
+offset_left = 483.0
+offset_top = 463.0
+offset_right = 568.72034
+offset_bottom = 548.0
+texture_normal = ExtResource("1_sblpm")
+ignore_texture_size = true
+stretch_mode = 4
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/BedIcon"]
+layout_mode = 0
+offset_right = 82.0
+offset_bottom = 82.0
+rounded = true
+fill_mode = 3
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/BedIcon"]
+position = Vector2(42, 43)
+scale = Vector2(0.076, 0.076)
+texture = ExtResource("3_1xcnr")
+
+[node name="BathIcon" type="TextureButton" parent="CanvasLayer"]
+offset_left = 585.0
+offset_top = 463.0
+offset_right = 670.72034
+offset_bottom = 548.0
+texture_normal = ExtResource("1_sblpm")
+ignore_texture_size = true
+stretch_mode = 4
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/BathIcon"]
+layout_mode = 0
+offset_right = 82.0
+offset_bottom = 82.0
+rounded = true
+fill_mode = 3
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/BathIcon"]
+position = Vector2(42, 43)
+scale = Vector2(0.076, 0.076)
+texture = ExtResource("4_ow1sv")
+
+[node name="OutdoorUi" type="TextureButton" parent="CanvasLayer"]
+offset_left = 678.0
+offset_top = 463.0
+offset_right = 849.0
+offset_bottom = 585.0
+texture_normal = ExtResource("5_75buv")
+ignore_texture_size = true
+stretch_mode = 4
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/OutdoorUi"]
+layout_mode = 0
+offset_right = 82.0
+offset_bottom = 82.0
+rounded = true
+fill_mode = 3
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/OutdoorUi"]
+position = Vector2(42, 43)
+scale = Vector2(0.076, 0.076)
+texture = ExtResource("6_c2iwn")
+
+[node name="RoomContainer" type="Node2D" parent="."]

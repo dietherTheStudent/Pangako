@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cm7xds7p8l017"]
+
+[ext_resource type="Script" uid="uid://bv68wamwguhmv" path="res://Scripts/Rooms/bed_room.gd" id="1_vinjn"]
+
+[node name="BedRoom" type="Node2D"]
+script = ExtResource("1_vinjn")

@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bv8p77lq81jdj"]
+
+[ext_resource type="Texture2D" uid="uid://bdglyf1ql0rkn" path="res://PangakoAssets/Charaters/ANGHELO.PNG" id="1_h455n"]
+
+[node name="Anghelo" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(599, 342.00003)
+scale = Vector2(0.09032258, 0.09032257)
+texture = ExtResource("1_h455n")

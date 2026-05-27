@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://byho1u2hloump"]
+
+[ext_resource type="Script" uid="uid://dw62oa2yjtpah" path="res://Scripts/Rooms/bath.gd" id="1_lhg54"]
+
+[node name="Bath" type="Node2D"]
+script = ExtResource("1_lhg54")
