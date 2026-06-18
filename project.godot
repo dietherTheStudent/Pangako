@@ -22,13 +22,19 @@ Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
 [dialogic]
 
 directories/dch_directory={
+"Anghelo": "res://Timelines/Anghelo.dch",
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }
-directories/dtl_directory={}
-layout/style_directory={}
+directories/dtl_directory={
+"day_1-timeline": "res://Timelines/day_1-timeline.dtl"
+}
+layout/style_directory={
+"": "res://Timelines/Style.tres",
+"Style": "res://Timelines/Style.tres"
+}
 glossary/default_case_sensitive=true
-layout/style_list=[]
-layout/default_style="Default"
+layout/style_list=["res://Timelines/Style.tres"]
+layout/default_style="res://Timelines/Style.tres"
 text/letter_speed=0.01
 text/initial_text_reveal_skippable=true
 text/text_reveal_skip_delay=0.1
@@ -62,6 +68,11 @@ audio/channel_defaults={
 }
 }
 variables={}
+
+[display]
+
+window/size/viewport_width=1980
+window/size/viewport_height=1080
 
 [editor_plugins]
 

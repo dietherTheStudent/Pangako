@@ -4,6 +4,8 @@ extends Node2D
 
 func _ready():
 	switch_room("res://Scene/Rooms/living_room.tscn")
+	var layout = Dialogic.start("day_1-timeline")
+	layout.register_character(load("res://Timelines/Anghelo.dch"), $Anghelo)
 
 func switch_room(room_path: String):
 	for child in room_container.get_children():

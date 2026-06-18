@@ -1,10 +1,11 @@
 [gd_scene load_steps=2 format=3 uid="uid://bv8p77lq81jdj"]
 
-[ext_resource type="Texture2D" uid="uid://bdglyf1ql0rkn" path="res://PangakoAssets/Charaters/ANGHELO.PNG" id="1_h455n"]
+[ext_resource type="Texture2D" uid="uid://bi1fngck7nw7v" path="res://PangakoAssets/Charaters/IMG_7856.PNG" id="1_h455n"]
 
 [node name="Anghelo" type="Node2D"]
+position = Vector2(1081, 330)
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(599, 342.00003)
-scale = Vector2(0.09032258, 0.09032257)
+position = Vector2(-64, 137.99998)
+scale = Vector2(1.1976638, 1.1771046)
 texture = ExtResource("1_h455n")

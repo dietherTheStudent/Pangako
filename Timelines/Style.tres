@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="DialogicStyle" load_steps=9 format=3 uid="uid://rwr74cxbe1i6"]
+
+[ext_resource type="PackedScene" uid="uid://syki6k0e6aac" path="res://addons/dialogic/Modules/DefaultLayoutParts/Base_TextBubble/text_bubble_base.tscn" id="1_duy0u"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_tdnkv"]
+[ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="3_1int0"]
+[ext_resource type="PackedScene" uid="uid://d2it0xiap3gnt" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/text_bubble_layer.tscn" id="4_ughpy"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="5_x3npl"]
+
+[sub_resource type="Resource" id="Resource_duy0u"]
+script = ExtResource("2_tdnkv")
+scene = ExtResource("1_duy0u")
+
+[sub_resource type="Resource" id="Resource_tdnkv"]
+script = ExtResource("2_tdnkv")
+scene = ExtResource("3_1int0")
+
+[sub_resource type="Resource" id="Resource_1int0"]
+script = ExtResource("2_tdnkv")
+scene = ExtResource("4_ughpy")
+overrides = {
+"name_label_enabled": "false",
+"text_size": "20.0"
+}
+
+[resource]
+script = ExtResource("5_x3npl")
+layer_list = Array[String](["10", "11"])
+layer_info = {
+"": SubResource("Resource_duy0u"),
+"10": SubResource("Resource_tdnkv"),
+"11": SubResource("Resource_1int0")
+}
+metadata/_latest_layer = "11"

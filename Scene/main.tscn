@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://b36awul026fed" path="res://Scripts/canvas_ui.gd" id="2_c2iwn"]
 [ext_resource type="Texture2D" uid="uid://evt6y8q5f6pb" path="res://PangakoAssets/Icons/Food icon.png" id="2_r34rm"]
 [ext_resource type="Texture2D" uid="uid://kqnjprrfep8p" path="res://PangakoAssets/Icons/Bath Icon.png" id="3_1xcnr"]
-[ext_resource type="PackedScene" uid="uid://bv8p77lq81jdj" path="res://Scene/Characters/anghelo.tscn" id="3_c2iwn"]
+[ext_resource type="PackedScene" uid="uid://bv8p77lq81jdj" path="res://Scene/Characters/Anghelo.tscn" id="3_c2iwn"]
 [ext_resource type="Texture2D" uid="uid://c2mokupvg25te" path="res://PangakoAssets/Icons/bed icon.png" id="4_ow1sv"]
 [ext_resource type="Texture2D" uid="uid://bd2k35js2mnek" path="res://PangakoAssets/Icons/arrow right.png" id="5_75buv"]
 [ext_resource type="Texture2D" uid="uid://5ebfcsq405yv" path="res://PangakoAssets/Icons/Door Icon.png" id="6_c2iwn"]
@@ -16,91 +16,95 @@ script = ExtResource("1_75buv")
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 script = ExtResource("2_c2iwn")
 
-[node name="Anghelo" parent="CanvasLayer" instance=ExtResource("3_c2iwn")]
-position = Vector2(-27, 4)
-
 [node name="KitchenIcon" type="TextureButton" parent="CanvasLayer"]
-offset_left = 375.0
-offset_top = 463.0
-offset_right = 460.72034
-offset_bottom = 548.0
+offset_left = 597.0
+offset_top = 910.0
+offset_right = 736.1695
+offset_bottom = 1048.0
 texture_normal = ExtResource("1_sblpm")
 ignore_texture_size = true
 stretch_mode = 4
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/KitchenIcon"]
 layout_mode = 0
-offset_right = 82.0
-offset_bottom = 82.0
+offset_right = 130.44916
+offset_bottom = 130.44916
 rounded = true
 fill_mode = 3
 
 [node name="Icon" type="Sprite2D" parent="CanvasLayer/KitchenIcon"]
-position = Vector2(42, 43)
-scale = Vector2(0.076, 0.076)
+position = Vector2(66.7246, 67.7246)
+scale = Vector2(0.1254492, 0.1254492)
 texture = ExtResource("2_r34rm")
 
-[node name="BedIcon" type="TextureButton" parent="CanvasLayer"]
-offset_left = 483.0
-offset_top = 463.0
-offset_right = 568.72034
-offset_bottom = 548.0
-texture_normal = ExtResource("1_sblpm")
-ignore_texture_size = true
-stretch_mode = 4
-
-[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/BedIcon"]
-layout_mode = 0
-offset_right = 82.0
-offset_bottom = 82.0
-rounded = true
-fill_mode = 3
-
-[node name="Icon" type="Sprite2D" parent="CanvasLayer/BedIcon"]
-position = Vector2(42, 43)
-scale = Vector2(0.076, 0.076)
-texture = ExtResource("3_1xcnr")
-
 [node name="BathIcon" type="TextureButton" parent="CanvasLayer"]
-offset_left = 585.0
-offset_top = 463.0
-offset_right = 670.72034
-offset_bottom = 548.0
+offset_left = 793.0
+offset_top = 911.0
+offset_right = 930.1526
+offset_bottom = 1047.0
 texture_normal = ExtResource("1_sblpm")
 ignore_texture_size = true
 stretch_mode = 4
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/BathIcon"]
 layout_mode = 0
-offset_right = 82.0
-offset_bottom = 82.0
+offset_right = 128.0
+offset_bottom = 128.0
 rounded = true
 fill_mode = 3
 
 [node name="Icon" type="Sprite2D" parent="CanvasLayer/BathIcon"]
-position = Vector2(42, 43)
-scale = Vector2(0.076, 0.076)
+position = Vector2(66.500015, 67.500015)
+scale = Vector2(0.12500003, 0.12500003)
+texture = ExtResource("3_1xcnr")
+
+[node name="BedIcon" type="TextureButton" parent="CanvasLayer"]
+offset_left = 980.44916
+offset_top = 914.0
+offset_right = 1114.5764
+offset_bottom = 1047.0
+texture_normal = ExtResource("1_sblpm")
+ignore_texture_size = true
+stretch_mode = 4
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/BedIcon"]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 128.0
+rounded = true
+fill_mode = 3
+
+[node name="Icon" type="Sprite2D" parent="CanvasLayer/BedIcon"]
+position = Vector2(64.50001, 65.50001)
+scale = Vector2(0.121000014, 0.121000014)
 texture = ExtResource("4_ow1sv")
 
 [node name="OutdoorUi" type="TextureButton" parent="CanvasLayer"]
-offset_left = 678.0
-offset_top = 463.0
-offset_right = 849.0
-offset_bottom = 585.0
+offset_left = 1152.4492
+offset_top = 916.0
+offset_right = 1408.9492
+offset_bottom = 1046.0
 texture_normal = ExtResource("5_75buv")
 ignore_texture_size = true
 stretch_mode = 4
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/OutdoorUi"]
 layout_mode = 0
-offset_right = 82.0
-offset_bottom = 82.0
+offset_right = 121.0
+offset_bottom = 121.0
 rounded = true
 fill_mode = 3
 
 [node name="Icon" type="Sprite2D" parent="CanvasLayer/OutdoorUi"]
-position = Vector2(42, 43)
-scale = Vector2(0.076, 0.076)
+position = Vector2(61.499973, 62.499973)
+scale = Vector2(0.11499995, 0.11499995)
 texture = ExtResource("6_c2iwn")
 
 [node name="RoomContainer" type="Node2D" parent="."]
+
+[node name="Anghelo" parent="." instance=ExtResource("3_c2iwn")]
+position = Vector2(1056, 338)
