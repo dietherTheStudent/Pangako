@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
+GameState="*res://Scripts/GameState.gd"
 
 [dialogic]
 
@@ -26,7 +27,11 @@ directories/dch_directory={
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }
 directories/dtl_directory={
-"day_1-timeline": "res://Timelines/day_1-timeline.dtl"
+"bath_intro": "res://Timelines/bath_intro.dtl",
+"bed_room_intro": "res://Timelines/bed_room_intro.dtl",
+"day_1-timeline": "res://Timelines/day_1-timeline.dtl",
+"kitchen_intro": "res://Timelines/kitchen_intro.dtl",
+"living_room_intro": "res://Timelines/living_room_intro.dtl"
 }
 layout/style_directory={
 "": "res://Timelines/Style.tres",
