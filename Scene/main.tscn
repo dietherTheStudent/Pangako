@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://dk7pwo6b5557b"]
+[gd_scene load_steps=15 format=3 uid="uid://dk7pwo6b5557b"]
 
 [ext_resource type="Script" uid="uid://kykitp4q24ye" path="res://Scripts/main.gd" id="1_75buv"]
 [ext_resource type="Texture2D" uid="uid://dk3q0sj8blbke" path="res://PangakoAssets/Icons/Slot.png" id="1_sblpm"]
@@ -8,7 +8,12 @@
 [ext_resource type="PackedScene" uid="uid://bv8p77lq81jdj" path="res://Scene/Characters/Anghelo.tscn" id="3_c2iwn"]
 [ext_resource type="Texture2D" uid="uid://c2mokupvg25te" path="res://PangakoAssets/Icons/bed icon.png" id="4_ow1sv"]
 [ext_resource type="Texture2D" uid="uid://bd2k35js2mnek" path="res://PangakoAssets/Icons/arrow right.png" id="5_75buv"]
+[ext_resource type="Texture2D" uid="uid://7b0o3y213xsa" path="res://PangakoAssets/Icons/Eat/full.png" id="5_mxd2g"]
 [ext_resource type="Texture2D" uid="uid://5ebfcsq405yv" path="res://PangakoAssets/Icons/Door Icon.png" id="6_c2iwn"]
+[ext_resource type="Texture2D" uid="uid://cel2q7ef7dwoo" path="res://PangakoAssets/Icons/Bath/full.png" id="7_0sxm5"]
+[ext_resource type="Texture2D" uid="uid://de55nj66w3rsu" path="res://PangakoAssets/Icons/Money  256 px.png" id="10_3pt4j"]
+[ext_resource type="Texture2D" uid="uid://lgqrngee6o12" path="res://PangakoAssets/Icons/Days/Dot.png" id="12_hspdg"]
+[ext_resource type="Texture2D" uid="uid://bm4v2sj7ygu1v" path="res://PangakoAssets/Icons/Days/Morning.png" id="13_0sxm5"]
 
 [node name="Main" type="Node2D"]
 script = ExtResource("1_75buv")
@@ -28,15 +33,16 @@ metadata/_edit_use_anchors_ = true
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/KitchenIcon"]
 layout_mode = 0
-offset_right = 130.44916
-offset_bottom = 130.44916
+offset_left = 2.3529358
+offset_top = 6.0
+offset_right = 132.58824
+offset_bottom = 129.0
+value = 20.0
 rounded = true
 fill_mode = 3
-
-[node name="Icon" type="Sprite2D" parent="CanvasLayer/KitchenIcon"]
-position = Vector2(66.7246, 67.7246)
-scale = Vector2(0.1254492, 0.1254492)
-texture = ExtResource("2_r34rm")
+nine_patch_stretch = true
+texture_under = ExtResource("2_r34rm")
+texture_progress = ExtResource("5_mxd2g")
 
 [node name="BathIcon" type="TextureButton" parent="CanvasLayer"]
 offset_left = 793.0
@@ -50,15 +56,16 @@ metadata/_edit_use_anchors_ = true
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer/BathIcon"]
 layout_mode = 0
-offset_right = 128.0
-offset_bottom = 128.0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 131.0
+offset_bottom = 131.0
+value = 50.0
 rounded = true
 fill_mode = 3
-
-[node name="Icon" type="Sprite2D" parent="CanvasLayer/BathIcon"]
-position = Vector2(66.500015, 67.500015)
-scale = Vector2(0.12500003, 0.12500003)
-texture = ExtResource("3_1xcnr")
+nine_patch_stretch = true
+texture_under = ExtResource("3_1xcnr")
+texture_progress = ExtResource("7_0sxm5")
 
 [node name="BedIcon" type="TextureButton" parent="CanvasLayer"]
 offset_left = 980.44916
@@ -104,7 +111,37 @@ position = Vector2(61.499973, 62.499973)
 scale = Vector2(0.11499995, 0.11499995)
 texture = ExtResource("6_c2iwn")
 
+[node name="TimeIcon" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(285.00003, 177)
+scale = Vector2(0.436, 0.436)
+texture = ExtResource("13_0sxm5")
+
+[node name="TokenDot1" type="Sprite2D" parent="CanvasLayer/TimeIcon"]
+position = Vector2(16.055054, 9.174347)
+scale = Vector2(0.8532111, 0.8532111)
+texture = ExtResource("12_hspdg")
+
+[node name="TokenDot2" type="Sprite2D" parent="CanvasLayer/TimeIcon"]
+position = Vector2(174.3117, 13.761353)
+scale = Vector2(0.8215413, 0.8215413)
+texture = ExtResource("12_hspdg")
+
 [node name="RoomContainer" type="Node2D" parent="."]
 
 [node name="Anghelo" parent="." instance=ExtResource("3_c2iwn")]
 position = Vector2(1056, 338)
+
+[node name="money" type="Node2D" parent="."]
+position = Vector2(670, 67)
+scale = Vector2(0.14349113, 0.14349113)
+
+[node name="Money256Px" type="Sprite2D" parent="money"]
+position = Vector2(-2501.8967, 348.45358)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("10_3pt4j")
+
+[node name="Label" type="Label" parent="money"]
+offset_left = 133.2835
+offset_top = -91.62883
+offset_right = 454.732
+offset_bottom = 103.50517

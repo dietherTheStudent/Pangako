@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://byho1u2hloump"]
 
 [ext_resource type="Script" uid="uid://dw62oa2yjtpah" path="res://Scripts/Rooms/bath.gd" id="1_lhg54"]
-[ext_resource type="Texture2D" uid="uid://c7hrwi2o7icgr" path="res://PangakoAssets/Rooms/IMG_8018.PNG" id="2_8pdyv"]
+[ext_resource type="Texture2D" uid="uid://dq828qef23ayl" path="res://PangakoAssets/Rooms/IMG_8023.PNG" id="2_8pdyv"]
 
 [node name="Bath" type="Node2D"]
 script = ExtResource("1_lhg54")

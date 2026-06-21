@@ -1,25 +1,117 @@
-[gd_scene load_steps=5 format=3 uid="uid://cyjm7kebkjtl7"]
+[gd_scene load_steps=15 format=3 uid="uid://cyjm7kebkjtl7"]
 
 [ext_resource type="Script" uid="uid://bd1p782n54w5o" path="res://Scripts/Rooms/kitchen.gd" id="1_aqpn5"]
 [ext_resource type="Texture2D" uid="uid://bfpucwalx5pjj" path="res://PangakoAssets/Rooms/IMG_8009.PNG" id="2_307c2"]
 [ext_resource type="Texture2D" uid="uid://1dnm6ktqlgss" path="res://PangakoAssets/Rooms/Cooking.PNG" id="3_nrudp"]
 [ext_resource type="Texture2D" uid="uid://cp0j7qnq2drsv" path="res://PangakoAssets/Rooms/Table.PNG" id="4_7etoi"]
+[ext_resource type="Texture2D" uid="uid://btee2u10puvpx" path="res://PangakoAssets/FoodUIs/CookBook.png" id="4_py5wh"]
+[ext_resource type="Texture2D" uid="uid://dguelw7xsee7m" path="res://PangakoAssets/FoodUIs/Cookbook/fried_chicken_page.png" id="6_xf14c"]
+[ext_resource type="Texture2D" uid="uid://b2pbawbuvl4cd" path="res://PangakoAssets/FoodUIs/Cookbook/CookButton.png" id="7_lep3q"]
+[ext_resource type="Texture2D" uid="uid://g6m6xyem6h1x" path="res://PangakoAssets/FoodUIs/Cookbook/Next button.png" id="8_pym01"]
+[ext_resource type="Texture2D" uid="uid://darr6ngfixpi5" path="res://PangakoAssets/FoodUIs/X button.png" id="9_pym01"]
+[ext_resource type="Texture2D" uid="uid://cs684apvfflnc" path="res://PangakoAssets/FoodUIs/Cookbook/IMG_8031.PNG" id="10_w7ts4"]
+[ext_resource type="Texture2D" uid="uid://hpy28ty7bka2" path="res://PangakoAssets/FoodUIs/Feeding/Chicken.png" id="11_dn4v0"]
+[ext_resource type="Texture2D" uid="uid://d11r824kgmnkx" path="res://PangakoAssets/FoodUIs/Feeding/Monggo.png" id="12_p4uco"]
+[ext_resource type="Texture2D" uid="uid://dxcmsn6nhd57c" path="res://PangakoAssets/FoodUIs/Cookbook/Number/1.png" id="12_ptc7y"]
+[ext_resource type="Texture2D" uid="uid://dcxnuwjdkmsbp" path="res://PangakoAssets/FoodUIs/Feeding/Hotdog & Egg.png" id="13_ptc7y"]
 
 [node name="Kitchen" type="Node2D"]
 script = ExtResource("1_aqpn5")
 
 [node name="Img8009" type="Sprite2D" parent="."]
-position = Vector2(993, 535)
+position = Vector2(991, 541)
 texture = ExtResource("2_307c2")
 
-[node name="Cooking" type="Node2D" parent="."]
+[node name="TableButton" type="Button" parent="."]
+offset_left = -20.0
+offset_top = 650.0
+offset_right = 408.0
+offset_bottom = 1087.0
+flat = true
 
-[node name="CookingAsset" type="Sprite2D" parent="Cooking"]
-position = Vector2(1024, 528)
+[node name="TableAsset" type="Sprite2D" parent="TableButton"]
+position = Vector2(1027, -115)
+texture = ExtResource("4_7etoi")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="CookingButton" type="Button" parent="CanvasLayer"]
+offset_left = 1102.0
+offset_top = 399.0
+offset_right = 1257.0
+offset_bottom = 556.0
+icon = ExtResource("4_py5wh")
+flat = true
+autowrap_trim_flags = 192
+expand_icon = true
+
+[node name="CookingAsset" type="Sprite2D" parent="."]
+position = Vector2(1010, 544)
 texture = ExtResource("3_nrudp")
 
-[node name="Table" type="Node2D" parent="."]
+[node name="Cookbook" type="CanvasLayer" parent="."]
 
-[node name="TableAsset" type="Sprite2D" parent="Table"]
-position = Vector2(979, 542)
-texture = ExtResource("4_7etoi")
+[node name="Cookbook" type="Sprite2D" parent="Cookbook"]
+position = Vector2(433.25, 652.75)
+scale = Vector2(0.8635, 0.86149997)
+texture = ExtResource("6_xf14c")
+
+[node name="CookButton" type="Button" parent="Cookbook"]
+offset_left = 91.0
+offset_top = 886.0
+offset_right = 331.0
+offset_bottom = 990.0
+icon = ExtResource("7_lep3q")
+flat = true
+metadata/_edit_use_anchors_ = true
+
+[node name="NextButton" type="Button" parent="Cookbook"]
+offset_left = 627.0
+offset_top = 921.0
+offset_right = 687.0
+offset_bottom = 995.0
+icon = ExtResource("8_pym01")
+flat = true
+
+[node name="Exit" type="Button" parent="Cookbook"]
+offset_left = 573.0
+offset_top = 289.0
+offset_right = 667.0
+offset_bottom = 384.0
+icon = ExtResource("9_pym01")
+flat = true
+
+[node name="Fridge" type="Sprite2D" parent="Cookbook"]
+position = Vector2(1563, 933)
+scale = Vector2(2.1686199, 2.284259)
+texture = ExtResource("10_w7ts4")
+
+[node name="FriedChicken" type="Sprite2D" parent="Cookbook/Fridge"]
+position = Vector2(-1.8444672, -252.59834)
+scale = Vector2(0.16300704, 0.13023919)
+texture = ExtResource("11_dn4v0")
+
+[node name="FriedChickenNum" type="Sprite2D" parent="Cookbook/Fridge"]
+position = Vector2(-77.92975, -231.58496)
+scale = Vector2(0.029662866, 0.029662866)
+texture = ExtResource("12_ptc7y")
+
+[node name="GInisangMonggo" type="Sprite2D" parent="Cookbook/Fridge"]
+position = Vector2(-5.5335083, -165.91812)
+scale = Vector2(0.15762, 0.13963479)
+texture = ExtResource("12_p4uco")
+
+[node name="GInisangMonggoNum" type="Sprite2D" parent="Cookbook/Fridge"]
+position = Vector2(-73.31853, -137.02475)
+scale = Vector2(0.030864492, 0.031166932)
+texture = ExtResource("12_ptc7y")
+
+[node name="Hotdogs&Eggs" type="Sprite2D" parent="Cookbook/Fridge"]
+position = Vector2(3.6889915, -76.1735)
+scale = Vector2(0.17845455, 0.16723149)
+texture = ExtResource("13_ptc7y")
+
+[node name="Hotdogs&EggsNum" type="Sprite2D" parent="Cookbook/Fridge"]
+position = Vector2(-75.16303, -47.28006)
+scale = Vector2(0.031543974, 0.031543978)
+texture = ExtResource("12_ptc7y")

@@ -1,11 +1,27 @@
-[gd_scene load_steps=2 format=3 uid="uid://bv8p77lq81jdj"]
+[gd_scene load_steps=5 format=3 uid="uid://bv8p77lq81jdj"]
 
 [ext_resource type="Texture2D" uid="uid://bi1fngck7nw7v" path="res://PangakoAssets/Charaters/IMG_7856.PNG" id="1_h455n"]
+[ext_resource type="Script" uid="uid://77y85gqwvdw5" path="res://Scripts/anghelo.gd" id="1_jph4l"]
+[ext_resource type="Texture2D" uid="uid://bmbnrrmgh0c0m" path="res://PangakoAssets/Charaters/AngheoInShower.PNG" id="2_a4prj"]
+[ext_resource type="Texture2D" uid="uid://bdglyf1ql0rkn" path="res://PangakoAssets/Charaters/ANGHELO.PNG" id="2_g5re0"]
 
 [node name="Anghelo" type="Node2D"]
 position = Vector2(1081, 330)
+script = ExtResource("1_jph4l")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
 position = Vector2(-64, 137.99998)
 scale = Vector2(1.1976638, 1.1771046)
 texture = ExtResource("1_h455n")
+
+[node name="AngheloFeeding" type="Sprite2D" parent="."]
+position = Vector2(-119, 434.99994)
+scale = Vector2(0.3990405, 0.39904043)
+texture = ExtResource("2_g5re0")
+
+[node name="AngheloInShower" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-386, 132)
+scale = Vector2(1.1592593, 1.1592592)
+texture = ExtResource("2_a4prj")

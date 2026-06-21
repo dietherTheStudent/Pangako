@@ -1,0 +1,88 @@
+[gd_scene load_steps=10 format=3 uid="uid://2gbes1kpnd84"]
+
+[ext_resource type="Script" uid="uid://58x8173iyicw" path="res://Scripts/Rooms/feeding_view.gd" id="1_8f67d"]
+[ext_resource type="Texture2D" uid="uid://bfpucwalx5pjj" path="res://PangakoAssets/Rooms/IMG_8009.PNG" id="1_gvb1v"]
+[ext_resource type="Texture2D" uid="uid://1dnm6ktqlgss" path="res://PangakoAssets/Rooms/Cooking.PNG" id="2_8f67d"]
+[ext_resource type="Texture2D" uid="uid://dgydpwfnrybne" path="res://PangakoAssets/FoodUIs/Feeding/Table for food.PNG" id="3_7qd21"]
+[ext_resource type="Texture2D" uid="uid://hpy28ty7bka2" path="res://PangakoAssets/FoodUIs/Feeding/Chicken.png" id="4_gvb1v"]
+[ext_resource type="Texture2D" uid="uid://bd2k35js2mnek" path="res://PangakoAssets/Icons/arrow right.png" id="6_fnwct"]
+[ext_resource type="Texture2D" uid="uid://b6difqxg6lch5" path="res://PangakoAssets/FoodUIs/Feeding/Spoon w_Chicken.png" id="7_8f67d"]
+[ext_resource type="Texture2D" uid="uid://dkooppqjcx6n" path="res://PangakoAssets/Icons/Arow icon.png" id="7_44yfl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8f67d"]
+
+[node name="feeding_view" type="Node2D"]
+script = ExtResource("1_8f67d")
+
+[node name="BG" type="Node2D" parent="."]
+
+[node name="Img8009" type="Sprite2D" parent="BG"]
+position = Vector2(1833, 438)
+scale = Vector2(1.8430555, 1.8430556)
+texture = ExtResource("1_gvb1v")
+
+[node name="Cooking" type="Sprite2D" parent="BG"]
+position = Vector2(1848.5001, 414.00003)
+scale = Vector2(1.859259, 1.8592591)
+texture = ExtResource("2_8f67d")
+
+[node name="AngheloSpot" type="Marker2D" parent="."]
+position = Vector2(1118, 404.00003)
+scale = Vector2(1, 0.99999994)
+
+[node name="Tablefull" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(997.00006, 420)
+scale = Vector2(1.0307581, 1.3504629)
+texture = ExtResource("3_7qd21")
+
+[node name="FoodDisplay" type="TextureRect" parent="."]
+z_index = 1
+offset_left = 796.0
+offset_top = 554.0
+offset_right = 1119.0
+offset_bottom = 877.0
+texture = ExtResource("4_gvb1v")
+expand_mode = 1
+
+[node name="NextButton" type="Button" parent="."]
+z_index = 1
+offset_left = 1118.0
+offset_top = 692.0
+offset_right = 3126.0
+offset_bottom = 1700.0
+scale = Vector2(0.1075, 0.122)
+icon = ExtResource("6_fnwct")
+flat = true
+
+[node name="PrevButton" type="Button" parent="."]
+z_index = 1
+offset_left = 522.0
+offset_top = 691.0
+offset_right = 2530.0
+offset_bottom = 1699.0
+scale = Vector2(0.13875002, 0.13299997)
+icon = ExtResource("7_44yfl")
+flat = true
+
+[node name="BackButton" type="Button" parent="."]
+z_index = 1
+offset_left = 1607.0
+offset_top = 237.0
+offset_right = 1607.0
+offset_bottom = 237.0
+
+[node name="MouthZone" type="Area2D" parent="."]
+z_index = 1
+
+[node name="mouth_shape" type="CollisionShape2D" parent="MouthZone"]
+shape = SubResource("CircleShape2D_8f67d")
+
+[node name="Spoon" type="TextureRect" parent="."]
+z_index = 1
+offset_left = 918.0
+offset_top = 568.0
+offset_right = 1117.864
+offset_bottom = 705.0
+texture = ExtResource("7_8f67d")
+expand_mode = 1
